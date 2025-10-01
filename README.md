@@ -18,7 +18,7 @@ Install OpenCOBOL (GnuCOBOL) on your system:
 sudo apt install open-cobol
 ```
 
-#### HCompilation
+#### Compilation
 ```bash
 cobc -x perceptron.cbl
 ```
