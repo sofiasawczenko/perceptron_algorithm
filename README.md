@@ -18,12 +18,12 @@ Install OpenCOBOL (GnuCOBOL) on your system:
 sudo apt install open-cobol
 ```
 
-#### Compilation
+## Compilation
 ```bash
 cobc -x perceptron.cbl
 ```
 
-#### Usage
+## Usage
 
 Run the program
 
